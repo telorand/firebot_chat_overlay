@@ -22,6 +22,18 @@ p {
     border-radius: 10px;
     padding: 2px;
     margin: 2px;
+    animation-name: chatfade;         /* The name of the @keyframes animation */
+    animation-duration: 3s;           /* The duration of the fade-out */
+    animation-timing-function: ease;  /* The speed curve of the fade-out */
+    animation-delay: 300s;            /* When to fade out a chat message */
+    animation-iteration-count: 1;     /* How many times to repeat the fade-out */
+    animation-fill-mode: forwards;    /* Make the element's properties stay at the end-state */
+}
+
+
+@keyframes chatfade {
+    from {opacity: 100%}  /* Start at 100% opacity */
+    to {opacity: 0%}      /* End at 0% opacity */
 }
 
 
