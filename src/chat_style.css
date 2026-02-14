@@ -1,11 +1,11 @@
 body {
-    font-family: Arial, sans-serif;
-    font-size: 16px;
+    font-family: Adwaita Sans, Arial, sans-serif;
+    font-size: 20px;
     color: white;
 }
 
 p {
-    font-weight: bold;
+    font-weight: normal;
     text-shadow: 1px 1px grey;
 }
 
@@ -18,10 +18,11 @@ p {
 
 .chat_message {
     width: 100%;
-    background-image: linear-gradient(180deg,rgb(228, 3, 3, 0.6) 0%, rgba(255, 140, 0, 0.6) 20%, rgba(255, 237, 0, 0.6) 40%, rgba(0, 128, 38, 0.6) 60%, rgba(0, 76, 255, 0.6) 80%, rgba(115, 41, 130, 0.6) 100%);
+    /*background-image: linear-gradient(180deg,rgb(228, 3, 3, 0.6) 0%, rgba(255, 140, 0, 0.6) 20%, rgba(255, 237, 0, 0.6) 40%, rgba(0, 128, 38, 0.6) 60%, rgba(0, 76, 255, 0.6) 80%, rgba(115, 41, 130, 0.6) 100%);*/
     border-radius: 10px;
     padding: 2px;
     margin: 2px;
+    margin-top: 20px;
     animation-name: chatfade;         /* The name of the @keyframes animation */
     animation-duration: 3s;           /* The duration of the fade-out */
     animation-timing-function: ease;  /* The speed curve of the fade-out */
@@ -62,7 +63,7 @@ p {
     font-size: 80%;
     font-weight: bold;
     font-family: "Courier New", monospace;
-    color: lightgray;
+    color: darkgray;
     margin-left: 5px;
     margin-right: 5px;
     padding-left: 3px;
