@@ -1,20 +1,22 @@
 const websocketURL = "ws://localhost:7472";
-const messageDisplayTime = 0; // Number of seconds to display a chat message before deleting it, set to 0 for permanent messages
-const messageFadeOut = false;
+const messageDisplayTime = 120; // Number of seconds to display a chat message before deleting it, set to 0 for permanent messages
+const messageFadeOut = true;
+const messageFadeSpeed = 50; // Lower is faster
+const messageFadeStep = 0.05; // Amount by which to reduce visibility with each tic. Smaller is smoother but may require a smaller fade speed so the fade doesn't feel sluggish.
 const debug = false;
 
 
 function fade(element) {
     let opacity = Number(window.getComputedStyle(element).getPropertyValue("opacity"));
     let timer = setInterval(function () {
-        if (opacity <= 0.1){
+        if (opacity <= messageFadeStep){
             element.remove();
             clearInterval(timer);
         } else {
-            opacity = opacity - 0.1;
+            opacity = opacity - messageFadeStep;
             element.style.opacity = opacity;
         }
-    }, 50);
+    }, messageFadeSpeed);
 }
 
 async function timeout_message(chat_msg) {
@@ -45,7 +47,7 @@ function replace_emotes(chat_msg) {
         if (just_emote) {
             emote_url = emote_url.replace(/1\.0$/, '2.0');
         }
-        let replace_txt = `<img src="${emote_url}">`;
+        let replace_txt = `<img src="${emote_url}" class="emotes">`;
         return_str = return_str.replace(chat_msg.emote_names[i], replace_txt);
     };
     return return_str;

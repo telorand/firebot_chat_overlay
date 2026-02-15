@@ -22,19 +22,8 @@ p {
     border-radius: 10px;
     padding: 2px;
     margin: 2px;
-    margin-top: 20px;
-    animation-name: chatfade;         /* The name of the @keyframes animation */
-    animation-duration: 3s;           /* The duration of the fade-out */
-    animation-timing-function: ease;  /* The speed curve of the fade-out */
-    animation-delay: 300s;            /* When to fade out a chat message */
-    animation-iteration-count: 1;     /* How many times to repeat the fade-out */
-    animation-fill-mode: forwards;    /* Make the element's properties stay at the end-state */
-}
-
-
-@keyframes chatfade {
-    from {opacity: 100%}  /* Start at 100% opacity */
-    to {opacity: 0%}      /* End at 0% opacity */
+    margin-top: 10px;
+    margin-bottom: 10px;
 }
 
 
@@ -49,7 +38,8 @@ p {
 .chat_badges {
     padding: 1px;
     margin: 1px;
-    display: inline;
+    display: inline flow;
+    vertical-align: middle;
     width: 15px;
     height: 15px;
 }
@@ -76,7 +66,15 @@ p {
     margin-top: 5px;
     margin-bottom: 5px;
     text-indent: 5px;
-    display: inline;
+    display: inline flow;
+    vertical-align: middle;
+}
+
+.emotes {
+    width: 35px;
+    height: 35px;
+    display: inline flow;
+    vertical-align: middle;
 }
 
 p.slash_me {
