@@ -62,6 +62,13 @@ p {
     display: inline;
 }
 
+.emotes {
+    width: 28px;
+    height: 28px;
+    display: inline flow;
+    vertical-align: middle;
+}
+
 p.slash_me {
     font-style: italic;
 }
