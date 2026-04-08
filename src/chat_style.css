@@ -1,5 +1,5 @@
 body {
-    font-family: Adwaita Sans, Arial, sans-serif;
+    font-family: "Adwaita Sans", Arial, sans-serif;
     font-size: 20px;
     color: white;
 }
@@ -38,21 +38,22 @@ p {
 .chat_badges {
     padding: 1px;
     margin: 1px;
-    display: inline flow;
-    vertical-align: middle;
+    display: inline;
     width: 15px;
     height: 15px;
 }
 
 .display_name {
     display: inline;
+    font-weight: bold;
 }
 
 .pronoun_tag {
-    display: inline;
+    display: inline flow;
+    vertical-align: middle;
     font-size: 80%;
     font-weight: bold;
-    font-family: "Courier New", monospace;
+    font-family: "Cascadia Code NF", "Courier New", monospace;
     color: darkgray;
     margin-left: 5px;
     margin-right: 5px;
@@ -66,8 +67,7 @@ p {
     margin-top: 5px;
     margin-bottom: 5px;
     text-indent: 5px;
-    display: inline flow;
-    vertical-align: middle;
+    display: inline;
 }
 
 .emotes {
